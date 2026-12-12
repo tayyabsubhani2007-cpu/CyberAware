@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Safety Tips | CyberAware</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="tips-nav">
+        <a class="tips-logo" href="index.html">Cyber<span>Aware</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="threats.html">Threats</a>
+            <a href="tips.html" class="active">Safety Tips</a>
+            <a href="quiz.html">Quiz</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" type="button">
+            ☀️ / 🌙
+        </button>
+    </header>
+
+    <main class="tips-page">
+
+        <section class="tips-intro">
+            <p class="eyebrow">PROTECT YOURSELF ONLINE</p>
+            <h1>Smart Safety Tips</h1>
+            <p>
+                Simple habits can make a big difference.
+                Explore these tips to protect yourself in the digital world.
+            </p>
+        </section>
+
+        <section class="tips-search">
+            <input
+                type="text"
+                id="tipSearch"
+                placeholder="Search tips... e.g. passwords, email, privacy"
+                aria-label="Search safety tips"
+            >
+            <p id="searchMessage" aria-live="polite">
+                Showing all safety tips.
+            </p>
+        </section>
+
+        <section class="tips-grid" id="tipsGrid">
+
+            <article class="tip-card">
+                <div class="tip-icon">🔐</div>
+                <h2>Use Strong Passwords</h2>
+                <p>Create long, unique passwords for your accounts.
+                   Avoid using your name or birthday.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">📩</div>
+                <h2>Avoid Suspicious Links</h2>
+                <p>Do not click unknown links in emails or messages.
+                   Check the sender before opening anything.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">🔄</div>
+                <h2>Update Your Software</h2>
+                <p>Keep your phone, computer, apps, and browser updated
+                   to fix security weaknesses.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">🛡️</div>
+                <h2>Enable Two-Factor Authentication</h2>
+                <p>Add an extra security step to your accounts,
+                   such as an authenticator app.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">📶</div>
+                <h2>Be Careful With Public Wi-Fi</h2>
+                <p>Avoid sensitive activities on untrusted public networks.
+                   Use secure websites and a trusted connection.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">🔒</div>
+                <h2>Protect Your Personal Information</h2>
+                <p>Think before sharing your address, phone number,
+                   location, or private photographs online.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">💾</div>
+                <h2>Back Up Important Files</h2>
+                <p>Keep copies of important documents and photographs
+                   in a secure backup location.</p>
+            </article>
+
+            <article class="tip-card">
+                <div class="tip-icon">👀</div>
+                <h2>Check Website Security</h2>
+                <p>Check the website address carefully before entering
+                   passwords or payment information.</p>
+            </article>
+
+        </section>
+
+        <section class="no-tips" id="noTips" hidden>
+            <h2>No tips found</h2>
+            <p>Try another search word, such as password or privacy.</p>
+        </section>
+
+        <section class="tips-reminder">
+            <h2>Stay alert. Stay protected.</h2>
+            <p>Small security habits today can prevent big problems tomorrow.</p>
+            <a href="quiz.html" class="tips-button">Test Your Cyber Knowledge</a>
+        </section>
+
+    </main>
+
+    <footer class="tips-footer">
+        <p>© 2026 CyberAware. Stay informed. Stay protected.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
