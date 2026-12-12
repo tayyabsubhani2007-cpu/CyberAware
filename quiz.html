@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Quiz | CyberAware</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="quiz-nav">
+        <a class="quiz-logo" href="index.html">Cyber<span>Aware</span></a>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="threats.html">Threats</a>
+            <a href="tips.html">Safety Tips</a>
+            <a href="quiz.html" class="active">Quiz</a>
+        </nav>
+
+        <button id="themeToggle" class="theme-toggle" type="button">
+            ☀️ / 🌙
+        </button>
+    </header>
+
+    <main class="quiz-page">
+
+        <section class="quiz-intro">
+            <p class="eyebrow">LEARN BY TESTING YOURSELF</p>
+            <h1>Cyber Security Quiz</h1>
+            <p>Test your knowledge and discover how safely you use the internet.</p>
+        </section>
+
+        <!-- QUIZ SECTION -->
+
+        <section class="quiz-container">
+            <h2>🧠 Test Your Cyber Knowledge</h2>
+            <p class="quiz-description">
+                Answer all five questions and check your score.
+            </p>
+
+            <form id="cyberQuiz">
+
+                <div class="question">
+                    <h3>1. What is phishing?</h3>
+                    <label>
+                        <input type="radio" name="q1" value="a">
+                        A type of online game
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="b">
+                        A scam that tricks people into sharing information
+                    </label>
+                    <label>
+                        <input type="radio" name="q1" value="c">
+                        A computer update
+                    </label>
+                </div>
+
+                <div class="question">
+                    <h3>2. Which password is the strongest?</h3>
+                    <label>
+                        <input type="radio" name="q2" value="a">
+                        123456
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="b">
+                        password123
+                    </label>
+                    <label>
+                        <input type="radio" name="q2" value="c">
+                        R!ver#82Moon$Blue
+                    </label>
+                </div>
+
+                <div class="question">
+                    <h3>3. What should you do with a suspicious email link?</h3>
+                    <label>
+                        <input type="radio" name="q3" value="a">
+                        Click it immediately
+                    </label>
+                    <label>
+                        <input type="radio" name="q3" value="b">
+                        Avoid clicking and verify the sender
+                    </label>
+                    <label>
+                        <input type="radio" name="q3" value="c">
+                        Forward it to everyone
+                    </label>
+                </div>
+
+                <div class="question">
+                    <h3>4. What does two-factor authentication provide?</h3>
+                    <label>
+                        <input type="radio" name="q4" value="a">
+                        An extra layer of account security
+                    </label>
+                    <label>
+                        <input type="radio" name="q4" value="b">
+                        Faster internet
+                    </label>
+                    <label>
+                        <input type="radio" name="q4" value="c">
+                        More storage space
+                    </label>
+                </div>
+
+                <div class="question">
+                    <h3>5. What is malware?</h3>
+                    <label>
+                        <input type="radio" name="q5" value="a">
+                        A safe website
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="b">
+                        A computer accessory
+                    </label>
+                    <label>
+                        <input type="radio" name="q5" value="c">
+                        Software designed to harm or misuse devices
+                    </label>
+                </div>
+
+                <button type="submit" class="quiz-button">
+                    Submit Answers
+                </button>
+
+            </form>
+
+            <div id="quizResult" class="quiz-result" aria-live="polite"></div>
+        </section>
+
+        <!-- PASSWORD CHECKER -->
+
+        <section class="password-container">
+            <h2>🔐 Password Strength Checker</h2>
+            <p>Enter a sample password to see how strong it is.</p>
+
+            <input
+                type="password"
+                id="passwordInput"
+                placeholder="Enter a sample password"
+                autocomplete="new-password"
+            >
+
+            <div class="password-options">
+                <label>
+                    <input type="checkbox" id="showPassword">
+                    Show password
+                </label>
+            </div>
+
+            <div class="strength-track">
+                <div id="strengthBar"></div>
+            </div>
+
+            <p id="strengthText" aria-live="polite">
+                Password strength: Not checked
+            </p>
+
+            <p class="password-note">
+                For privacy, use a sample password rather than a real password.
+                This checker runs in your browser.
+            </p>
+        </section>
+
+    </main>
+
+    <footer class="quiz-footer">
+        <p>© 2026 CyberAware. Stay informed. Stay protected.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
